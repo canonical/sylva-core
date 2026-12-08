@@ -1,6 +1,6 @@
 dependencies:
 - name: sylva-library
   repository: https://gitlab.com/api/v4/projects/56163211/packages/helm/base
-  version: 0.3.5
-digest: sha256:a3f082d5730f501db1b2888f6b39619ded9c8fc9901d8d7768fa747764fcc613
-generated: "2025-05-20T06:39:03.279265114Z"
+  version: 0.11.2
+digest: sha256:7b08b8c2949d8a8013e842a0e08e309362b35b8ac5816d05e5c5ae88438d0775
+generated: "2026-12-08T22:43:07.890578391Z"
